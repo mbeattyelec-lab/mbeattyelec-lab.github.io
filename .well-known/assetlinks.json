@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uk.co.mbselectrical.sparkytools",
+      "sha256_cert_fingerprints": [
+        "EA:AF:3A:73:9D:48:29:06:CA:8E:DB:95:46:E7:07:62:A1:1B:9A:94:F4:1F:00:BA:0A:08:AD:56:26:BD:C3:1E",
+        "9A:57:40:03:B4:02:31:4A:B6:AE:8B:66:B8:95:ED:57:11:FD:A1:AA:8B:84:2A:55:01:A7:21:66:1A:E9:7A:AC",
+        "48:1F:61:8A:E5:13:56:55:F5:C0:CB:47:03:03:54:A5:7B:27:F8:60:96:24:05:8C:86:89:96:7E:C9:85:62:E7"
+      ]
+    }
+  }
+]
